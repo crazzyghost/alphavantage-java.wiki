@@ -1,4 +1,4 @@
-**alphavantage-java** was created to make accessing the [AlphaVantage API](https://www.alphavantage.co/) with Java fairly simple and fun. It provides a provides a fluent interface for usage. 
+**alphavantage-java** was created to provide a fluent interface for accessing the [AlphaVantage API](https://www.alphavantage.co/) with Java.
 
 ## Getting Started
 
@@ -53,7 +53,7 @@ These five steps summarize how to access data using this library
 
 #### 1. `Config`uring the wrapper
 
-Access to the API is through the AlphaVantage Singleton which is accessed using the `static` `.api()` method call on the class.
+Access to the API is through the AlphaVantage Singleton which is accessed using the `static` `api()` method of the class.
 
 > Initialize the singleton with a `Config` instance once through out your apps lifetime.
 
