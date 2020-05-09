@@ -76,7 +76,7 @@ That's it! We're good to go.
 
 #### 2. Selecting a `category`
 
-The available API categories to select from currently are: Stock Time Series, Forex, Crypto Currencies, Exchange Rates and Technical Indicators.
+The available API categories to select from currently are: Stock Time Series, Foreign Exchange(FX), Digital Currencies, Exchange Rates and Technical Indicators.
 
 > Each of these is exposed through a method call in the instantiated wrapper.
 
@@ -85,8 +85,8 @@ The available API categories to select from currently are: Stock Time Series, Fo
 | Stock Time Series Data    | `.timeSeries()`       |
 | Forex Rate Data           | `.forex()`            |
 | Exchange Rate Data        | `.exchangeRate()`     |
-| Crypto Currency Data      | `.crypto()`           |
-| Technical Indicators      | `.indicator()`        |
+| Digital Currency Data     | `.crypto()`           |
+| Technical Indicator Data  | `.indicator()`        |
 
 For example, to select the Stock Time Series:
 
